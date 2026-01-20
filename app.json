@@ -1,4 +1,36 @@
 {
   "name": "AyoPukulAku",
-  "displayName": "AyoPukulAku"
+  "displayName": "Ayo Pukul Aku",
+  "expo": {
+    "name": "Ayo Pukul Aku",
+    "slug": "ayopukulaku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/images/splash-screen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#dc2626"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ayopukulaku.app",
+      "icon": "./src/assets/images/logo.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/logo.png",
+        "backgroundColor": "#dc2626"
+      },
+      "package": "com.ayopukulaku.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    }
+  }
 }

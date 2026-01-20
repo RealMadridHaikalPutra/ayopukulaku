@@ -35,7 +35,11 @@
 		<true/>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>Ayo Pukul Aku membutuhkan akses lokasi Anda saat aplikasi dipakai untuk menemukan pengguna terdekat dan membuat arena duel.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Ayo Pukul Aku membutuhkan akses lokasi terus-menerus untuk fitur kehadiran dan pembaruan lokasi meskipun aplikasi berjalan di latar belakang (opsional).</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Ayo Pukul Aku memerlukan akses lokasi selalu untuk fitur tertentu yang berjalan di latar belakang.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>
